@@ -17,5 +17,16 @@
 
 ### Case2 特定标签下的文章  
 ```html
-
+  <!--TagListTemplate-->
+  <span>{[tagcurrent]}</span>
+  <ul style='padding-left:0px;'>{[taglist]}</ul>
+  <!--TagListTemplateEnd-->
 ```  
+**{[tagcurrent]}** 是当前指定的标签名字，**{[taglist]}** 会装载下一部分的内容↓  
+
+```html
+  <!--TagListItemTemplate-->
+  <li><a class='taglink' href='{[taglistitemlink]}'>{[taglistitemtitle]}</a></li><!--日期：{[taglistitemdate]}-->
+  <!--TagListItemTemplateEnd-->
+```
+**{[taglistitemlink]}** 是当前标签下**某一篇文章（某一项）**的链接.同理**{[taglistitemtitle]}** 是其链接，**{[taglistitemdate]}** 是其日期(xxxx-xx-xx)  
