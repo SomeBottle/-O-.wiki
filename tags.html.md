@@ -12,3 +12,10 @@
   [<a href='{[tagitemlink]}' class='itemlink'>{[tagitemtitle]}</a>]
   <!--TagItemTemplateEnd-->
 ```
+**直接访问**标签页时，默认显示所有标签，由以上部分你可以充分自定义**每个标签项**的样式.  
+**{[tagitemlink]}** 是每个标签的链接，**{[tagitemtitle]}** 是每个标签的名字  
+
+### Case2 特定标签下的文章  
+```html
+
+```  
