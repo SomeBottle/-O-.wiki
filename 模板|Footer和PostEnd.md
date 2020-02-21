@@ -1,7 +1,7 @@
 ### 在看这个之前，请务必去README看模板特殊占位.  
-* 鉴于<!--Footer-->可以在main.html和post.html里都可以放，可以利用<!--PostEnd-->和<!--Footer-->在加载**页面**的时候剔除评论框.  
+* 鉴于{(Footer:)}可以在main.html和post.html里都可以放，可以利用{(:PostEnd)}和{(Footer:)}在加载**页面**的时候剔除评论框.  
 ```html
-<!--Post-->
+{(Post)}
 <div class="autopagerize_page_element">
 	<div class="content">
 		<div class="post-page">
@@ -20,11 +20,16 @@
 							<!--<a href='#' class='taglink'>日常</a>-->
 						</div>
 					</div>
-					<!--PostEnd-->
+					{(:PostEnd)}
 					<!--Comment-->
                     <div class='comments'>{[comments]}</div>
-					<!--Footer-->
+					{(Footer:)}
 				</div>
 			</div>
+		</div>
+	</div>
+</div>
+<script>PJAX.autoprevent();PJAX.sel('container');PJAX.start();</script>
+{(PageType)}{[pagetype]}{(PageTypeEnd)}
 ```
 如示例所示，评论框被夹在postend和footer之间.在加载**文章**时一切正常，但是加载**页面**时，comment部分会自动去掉.  
