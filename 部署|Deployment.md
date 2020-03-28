@@ -8,7 +8,7 @@
 
 3.接下来你可以从**Releases**内下载最新释放版本的zip包，将内容提交到**上述网站服务器**中.  
 
-4.后台初始化的时候不会提交loading的图片，你需要**手动将loadingcloth.gif**上传到上述网站服务器. 
+4.后台初始化的时候不会提交loading的图片，你需要**手动将loadingcloth.gif**上传到博客仓库. 
 
 ### 关键时刻   
 5.进入你要搭建博客的github账户的**settings**->**Developer settings**->**Personal access tokens**，点击**Generate new token**，勾选repo的权限节点，点击**Generate token**创建token。  
