@@ -1,4 +1,4 @@
-### archives.html是归档的模板页面  
+### archives.otp.html是归档的模板页面  
 
   ```html
   {(Archives)} {[archives]} {(ArchivesEnd)} 
