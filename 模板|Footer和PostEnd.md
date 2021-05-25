@@ -1,5 +1,5 @@
 ### 在看这个之前，请务必去README看模板特殊占位.  
-* 鉴于{(Footer:)}可以在main.html和post.html里都可以放，可以利用{(:PostEnd)}和{(Footer:)}在加载**页面**的时候剔除评论框.  
+* {(Footer:)}可以放在```post.html```里，可以利用{(:PostEnd)}和{(Footer:)}在加载**页面**的时候剔除评论框.示例如下：    
 ```html
 {(Post)}
 <div class="autopagerize_page_element">
