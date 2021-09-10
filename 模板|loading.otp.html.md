@@ -72,7 +72,7 @@
 ```html
 <div class='loading' id='loading'><img src='./loadingcloth.gif' id='loadingpic'></img><div id='loadkk'></div></div>
 ```
-1. 首先，我们加入了```<div id='loadkk'></div>```这一个小块，**并设置了id:loadkk**.  
+1. 首先，我们加入了```<div id='loadkk'></div>```这一个小块，**并设置了id:loadkk**. 👆  
 
 ```css
 #loadkk{
@@ -80,7 +80,7 @@ width:50px;height:60px;background-color:green;
 position:absolute;
 }
 ```
-2. 接下来，我们对这个玩意进行初步的样式设定，就整成原谅色好了！  
+2. 接下来，我们对这个玩意进行初步的样式设定，就整成原谅色好了！ 👆   
 
 ```css
 @keyframes loadkin{
@@ -100,7 +100,7 @@ position:absolute;
    }
 }
 ```
-3. 其次，我们用@keyframes规定一下方块随着显示/消失的动画.依照预期，小绿块应该会从左边飞到屏幕中间再飞走.  
+3. 其次，我们用@keyframes规定一下方块随着显示/消失的动画.依照预期，小绿块应该会从左边飞到屏幕中间再飞走. 👆   
 
 ```css
 .loadkmovein{
@@ -110,7 +110,7 @@ position:absolute;
     animation:loadkout 0.5s ease forwards;
 }
 ```
-4. 这之后，我们再配置一下animation，并为对应的class设置这些动画  
+4. 这之后，我们再配置一下animation，并为对应的class设置这些动画  👆  
 
 ```html
 <loadset style='display:none'>
@@ -129,7 +129,7 @@ position:absolute;
 }
 </loadset>
 ```
-5. 最后，我们分别在"in"和"out"动画中加入对应的元素和样式对应的class，大功告成！  
+5. 最后，我们分别在"in"和"out"动画中加入对应的元素和样式对应的class，大功告成！👆    
 
 **按照预期，加载开始时，绿色小块从屏幕左方飞入然后停留，直至页面加载完之后往右方飞走**  
 ![](https://s1.ax1x.com/2020/04/09/G4UZ5t.gif)  
