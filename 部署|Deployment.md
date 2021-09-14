@@ -9,7 +9,7 @@ https://github.com/SomeBottle/-O-/issues/5
 
 ![](https://s2.ax1x.com/2020/02/16/3pbR3j.png)  
 
-2.找一个支持静态页面的网站服务器。什么？！近在咫尺————Github Pages/Coding Pages.  
+2.找一个支持静态页面的网站服务器。什么，近在咫尺？！————Github Pages.  
 
 3.接下来你可以从**Releases**内下载最新释放版本的zip包，将内容提交到**上述网站服务器**中.  
 
