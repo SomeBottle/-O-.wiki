@@ -23,6 +23,7 @@
 * "id:loading"是一个简陋的元素选择器，代表针对id为loading的元素进行操作。另外支持的方式还有**class:xxx**和**tag:xxx**，分别对应```getElementsByClassName```和```getElementsByTagName```    
 * 在元素选择器之后的"loadshow","loadhide"则是对应动画播放的时候元素**附上的class**，这样可以轻松自定义动画.  
 * "listening"项是指**被动画监听器所监听的元素**，当这个元素的**显示动画**或者**离开动画**进行完毕时，页面会进行下一步处理.**建议和默认的loading.otp.html一样，把loading浮层用一个大\<div>包裹起来，在listening这里设置监听这个\<div>**  
+* **注意**，```listening```项只支持用```id```对元素id进行选择。  
 
 #### 巧用css3  
 ```css
