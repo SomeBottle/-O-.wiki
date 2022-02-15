@@ -133,5 +133,5 @@ position:absolute;
 5. 最后，我们分别在"in"和"out"动画中加入对应的元素和样式对应的class，大功告成！👆    
 
 **按照预期，加载开始时，绿色小块从屏幕左方飞入然后停留，直至页面加载完之后往右方飞走**  
-![](https://s1.ax1x.com/2020/04/09/G4UZ5t.gif)  
+![](https://wx2.sinaimg.cn/mw2000/ed039e1fgy1gzebsx2quyg20z50k50yr.gif)  
 
