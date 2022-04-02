@@ -39,5 +39,6 @@
 5. 关于后台配置，详见文档[管理|后台的使用](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8)  
 
 ### PS：
-* 要发布第一篇文章才有首页显示，归档和标签页需要在后台自助生成（点击O_o?按钮)  
+* 要发布第一篇文章才有首页显示，归档和标签页需要在后台自助生成（点击[O_o?按钮](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8))  
+* ```标签页/归档页```需要在后台[手动创建](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8)  
 * 如果忘记了你自己设置的密码，你可以**清除当前网页数据**来重置，在PC端的浏览器可以在开发者工具的Application-LocalStorage选项里删除键**secretcode**  
