@@ -34,9 +34,11 @@
 
 3. 接下来会询问你**是否初始化**。（那当然是确定咯！）  
 
-4. 初始化完毕，进入后台，开始<del>高雅♂地</del>撰写吧！  
+4. 初始化完毕，进入后台
 
-5. 关于后台配置，详见文档[管理|后台的使用](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8)  
+5. 对站点进行**简单配置**，详见文档[管理|后台的使用](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8)  
+
+6. 开始<del>高雅♂地</del>撰写吧！ 
 
 ### PS：
 * 要发布第一篇文章才有首页显示，归档和标签页需要在后台自助生成（点击[O_o?按钮](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8))  
