@@ -38,7 +38,11 @@
 
 5. 对站点进行**简单配置**，详见文档[管理|后台的使用](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8)  
 
-6. 开始<del>高雅♂地</del>撰写吧！ 
+6. [配置站点名](https://github.com/SomeBottle/-O-#mainjson%E5%8F%AF%E9%85%8D%E7%BD%AE%E9%A1%B9)  
+
+   - **请务必第一时间配置**
+
+7. 开始<del>高雅♂地</del>撰写吧！ 
 
 ### PS：
 * 要发布第一篇文章才有首页显示，归档和标签页需要在后台自助生成（点击[O_o?按钮](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8))  
