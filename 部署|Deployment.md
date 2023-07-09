@@ -15,7 +15,7 @@
 
 1. 准备好上述内容后，访问：
 [https://dod.xbottle.top/](https://dod.xbottle.top/)  
-（这个是基于本仓库的GithubPages服务的，请放心使用）  
+（这个是基于本仓库的GithubPages服务的，请放心食用~）  
 这就是博客后台。  
 
     ![image](https://user-images.githubusercontent.com/12976469/161366700-8a33d7fd-3f9c-49c0-b2b6-4a7d2225aedf.png)  
@@ -43,4 +43,4 @@
 ### PS：
 * 要发布第一篇文章才有首页显示，归档和标签页需要在后台自助生成（点击[O_o?按钮](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8))  
 * ```标签页/归档页```需要在后台[手动创建](https://github.com/SomeBottle/-O-/wiki/%E7%AE%A1%E7%90%86%7C%E5%90%8E%E5%8F%B0%E7%9A%84%E4%BD%BF%E7%94%A8)  
-* 如果忘记了你自己设置的密码，你可以**清除当前网页数据**来重置，在PC端的浏览器可以在开发者工具的Application-LocalStorage选项里删除键**secretcode**  
+* 如果忘记了你自己设置的密码，你可以故意输错，程序会直接清空本地加密存储的密码。亦可以**清除当前网页数据**来进行重置，在PC端的浏览器中可以在开发者工具的Application-LocalStorage选项里删除键**secretcode**  
